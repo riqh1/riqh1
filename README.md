@@ -11,7 +11,7 @@ Exploro automação com Python e Lua e desenvolvimento web com HTML e Node.js.
 <table>
   <tr>
     <td width="50%"><strong><a href="https://github.com/riqh1?tab=repositories">GitHub</a></strong><br/>Repositórios públicos e documentação.</td>
-    <td width="50%"><strong><a href="https://www.youtube.com/@Ritz1">YouTube</a></strong><br/>Vídeos do canal Ritz.</td>
+    <td width="50%"><strong><a 
   </tr>
 </table>
 
