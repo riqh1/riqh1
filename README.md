@@ -21,4 +21,4 @@ Python · Lua · HTML · Node.js · Photoshop · Premiere Pro · Canva
 
 ---
 
-[GitHub](https://github.com/RitzDeveloper) · [YouTube](https://www.youtube.com/@Ritz1) · [Discord](https://discord.gg/4aHmSFTDK4)
+[GitHub](https://github.com/RitzDeveloper) · [Discord](https://discord.gg/UsGHxAnECk)
