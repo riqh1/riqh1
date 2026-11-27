@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="title">
-  <title id="title">Ritz — Scripts, automação e web</title>
-  <defs>
-    <linearGradient id="background"><stop stop-color="#0b101a"/><stop offset="1" stop-color="#111e2b"/></linearGradient>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M 22 0 H 0 V 22" fill="none" stroke="#273b4c" opacity=".55"/></pattern>
-  </defs>
-  <rect x="1" y="1" width="958" height="234" rx="15" fill="url(#background)" stroke="#26374a"/>
-  <rect x="554" y="25" width="365" height="186" rx="10" fill="url(#grid)"/>
-  <text x="54" y="59" fill="#8fdbd0" font-family="monospace" font-size="15" letter-spacing="3">@RITZDEVELOPER</text>
-  <text x="50" y="131" fill="#f2f6fc" font-family="system-ui, sans-serif" font-size="68" font-weight="700">Ritz</text>
-  <text x="54" y="175" fill="#b6c6d8" font-family="system-ui, sans-serif" font-size="24">Scripts, automação e web</text>
-  <g fill="none" stroke-linejoin="round" stroke-width="2.5"><path d="M590 155 H640 L684 111 H783 L837 57 H887" stroke="#8fdbd0"/><path d="M783 111 L837 165 H887" stroke="#7ea9f0" stroke-dasharray="5 6"/></g>
-  <g fill="#111e2b" stroke-width="2.5"><circle cx="590" cy="155" r="6" stroke="#8fdbd0"/><circle cx="783" cy="111" r="8" stroke="#8fdbd0"/><circle cx="887" cy="57" r="6" stroke="#8fdbd0"/><circle cx="887" cy="165" r="6" stroke="#7ea9f0"/></g>
+<title id="title">D'Andrad — Scripts, automação e web</title>
+<defs>
+<linearGradient id="background"><stop stop-color="#140e0b"/><stop offset="1" stop-color="#321a0e"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M 22 0 H 0 V 22" fill="none" stroke="#694025" opacity=".55"/></pattern>
+</defs>
+<rect x="1" y="1" width="958" height="234" rx="15" fill="url(#background)" stroke="#73401f"/>
+<rect x="554" y="25" width="365" height="186" rx="10" fill="url(#grid)"/>
+<text x="54" y="59" fill="#ff9b42" font-family="monospace" font-size="15" letter-spacing="3">@RIQH1</text>
+<text x="50" y="131" fill="#fff3e5" font-family="system-ui, sans-serif" font-size="68" font-weight="700">D'Andrad</text>
+<text x="54" y="175" fill="#edbb92" font-family="system-ui, sans-serif" font-size="24">Scripts, automação e web</text>
+<g fill="none" stroke-linejoin="round" stroke-width="2.5"><path d="M590 155 H640 L684 111 H783 L837 57 H887" stroke="#ff9b42"/><path d="M783 111 L837 165 H887" stroke="#df7137" stroke-dasharray="5 6"/></g>
+<g fill="#321a0e" stroke-width="2.5"><circle cx="590" cy="155" r="6" stroke="#ff9b42"/><circle cx="783" cy="111" r="8" stroke="#ff9b42"/><circle cx="887" cy="57" r="6" stroke="#ff9b42"/><circle cx="887" cy="165" r="6" stroke="#df7137"/></g>
 </svg>
