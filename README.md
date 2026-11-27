@@ -11,7 +11,7 @@ Exploro automação com Python e Lua e desenvolvimento web com HTML e Node.js.
 <table>
   <tr>
     <td width="50%"><strong><a href="https://github.com/riqh1?tab=repositories">GitHub</a></strong><br/>Repositórios públicos e documentação.</td>
-    <td width="50%"><strong><a 
+    <td width="50%"><strong><a href="https://discord.gg/UsGHxAnECk">Discord</a></strong><br/>Link de convite.</td>
   </tr>
 </table>
 
